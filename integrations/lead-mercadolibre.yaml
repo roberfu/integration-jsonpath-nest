@@ -1,0 +1,23 @@
+integration: lead-mercadolibre
+verb: POST
+match:
+  - $.dni
+  - $.name
+  - $.phone
+  - $.branch
+  - $.email
+action: lead.create
+fields:
+  name: string
+  dni: string
+  phone: string
+  branch: string
+  email: string
+  source: string
+mapping:
+  name: $.name
+  dni: $.dni
+  phone: $.phone
+  branch: $.branch
+  email: $.email
+  source: 'lead-mercadolibre'

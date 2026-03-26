@@ -1,7 +1,8 @@
 import { Module } from '@nestjs/common';
+import { IntegrationModule } from './integration/integration.module';
 
 @Module({
-  imports: [],
+  imports: [IntegrationModule],
   controllers: [],
   providers: [],
 })

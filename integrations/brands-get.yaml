@@ -1,0 +1,7 @@
+integration: brands-get
+verb: GET
+type: brands
+match: []
+action: brand.findAll
+fields: {}
+mapping: {}

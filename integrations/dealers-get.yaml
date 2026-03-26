@@ -1,0 +1,7 @@
+integration: dealers-get
+verb: GET
+type: dealers
+match: []
+action: dealer.findAll
+fields: {}
+mapping: {}

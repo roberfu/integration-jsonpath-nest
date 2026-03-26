@@ -1,0 +1,22 @@
+integration: lead-meta
+verb: POST
+match:
+  - $.nombre
+  - $.celular
+  - $.sucursal
+  - $.correo
+action: lead.create
+fields:
+  name: string
+  dni: string
+  phone: string
+  branch: string
+  email: string
+  source: string
+mapping:
+  name: $.nombre
+  dni:
+  phone: $.celular
+  branch: $.sucursal
+  email: $.correo
+  source: 'lead-meta'
